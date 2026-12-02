@@ -8,6 +8,18 @@
 
 ---
 
+## 📱 Aperçu de l'application
+
+| Connexion & Inscription OTP | Discussion privée en temps réel | Photos & Réactions emojis |
+| :---: | :---: | :---: |
+| <img src="./screenshot/01-connexion-otp.png" width="220" alt="Écran de connexion et création de compte"> | <img src="./screenshot/02-discussion-privee.png" width="220" alt="Interface de discussion privée avec Abby"> | <img src="./screenshot/03-reactions-et-photo.png" width="220" alt="Barre de réactions emojis et envoi de photo par Abby"> |
+
+| Réponse naturelle & réactions | Mémoire & Score relationnel | Installation PWA (iOS & Android) |
+| :---: | :---: | :---: |
+| <img src="./screenshot/04-reaction-et-reponse.png" width="220" alt="Réaction affichée et réponse d'Abby"> | <img src="./screenshot/05-memoire-et-lien.png" width="220" alt="Fenêtre Mémoire d'Abby et stade relationnel"> | <img src="./screenshot/06-installation-pwa.png" width="300" alt="Invitation d'installation PWA sur iPhone et Pixel"> |
+
+---
+
 ## ✨ Fonctionnalités principales
 
 ### 💬 Messagerie naturelle et contextuelle
