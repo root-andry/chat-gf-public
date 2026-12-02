@@ -1,0 +1,20 @@
+# Dépôt public d'information uniquement — ne jamais inclure de code source ni de secrets
+.env
+.env.*
+node_modules/
+lib/
+netlify/
+public/
+supabase/
+package.json
+package-lock.json
+netlify.toml
+.agents/
+.netlify/
+.vs/
+.vscode/
+images/
+/images
+*.log
+.DS_Store
+Thumbs.db
