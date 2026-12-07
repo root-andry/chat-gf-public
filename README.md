@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="public/icons/app-logo.png" alt="Logo Chat Flirt" width="96" height="96" />
-
 # Chat Flirt 💕
 
-**Messagerie privée IA en temps réel, appels vocaux en direct, mémoire émotionnelle et notifications proactives — installable en PWA sur Mobile & Desktop.**
+**Messagerie privée IA en temps réel, appels vocaux en direct, mémoire émotionnelle et notifications spontanées — installable sur Mobile & Desktop.**
 
-[![PWA Ready](https://img.shields.io/badge/PWA-Installable-c048e8?style=for-the-badge)](public/manifest.webmanifest)
-[![Netlify Functions](https://img.shields.io/badge/Backend-Netlify%20Functions-00c7b7?style=for-the-badge)](netlify.toml)
-[![Supabase](https://img.shields.io/badge/Auth%20%26%20DB-Supabase-3ecf8e?style=for-the-badge)](supabase/schema.sql)
-[![Google Gemini](https://img.shields.io/badge/AI%20%26%20Voice-Google%20Gemini-4285f4?style=for-the-badge)](lib/gemini.mjs)
+![PWA Installable](https://img.shields.io/badge/PWA-Mobile%20%26%20Desktop-c048e8?style=for-the-badge)
+![Appels Vocaux](https://img.shields.io/badge/Voix-Appels%20en%20direct-ff4d94?style=for-the-badge)
+![Mémoire IA](https://img.shields.io/badge/IA-M%C3%A9moire%20long%20terme-6c47ff?style=for-the-badge)
+![Code Privé](https://img.shields.io/badge/Code%20Source-Priv%C3%A9-1e1b2e?style=for-the-badge)
 
-[Présentation animée](#-présentation-en-images--vidéo-animée) •
-[Fonctionnalités](#-fonctionnalités-complètes) •
-[Captures Desktop & Mobile](#-captures-décran-desktop--mobile) •
-[Architecture](#️-architecture-du-projet) •
-[Installation](#-installation--déploiement)
+🌐 **[Accéder à l'application](https://chat-gf.netlify.app/)**
+
+[Aperçu](#-aper%C3%A7u-en-action) •
+[Fonctionnalités](#-fonctionnalit%C3%A9s) •
+[Guide d'utilisation](#-guide-dutilisation) •
+[Captures d'écran](#-captures-d%C3%A9cran-desktop--mobile) •
+[Confidentialité](#-code-source--confidentialit%C3%A9)
 
 </div>
 
@@ -23,44 +23,44 @@
 
 ## ✨ À propos du projet
 
-**Chat Flirt** est une application web progressive (**PWA**) de discussions privées propulsée par **Google Gemini** et **Supabase**.  
-Contrairement à un chatbot classique, chaque personnage possède sa propre personnalité, son quotidien, une **mémoire à long terme**, une **évolution relationnelle réaliste (score de 0 à 100)**, la capacité d'**envoyer et comprendre des photos**, de **passer des appels vocaux en temps réel**, et même de **t'écrire spontanément** au fil de la journée via des notifications push.
+**Chat Flirt** est une application web progressive (**PWA**) de discussions privées avec des compagnons virtuels dotés d'une véritable personnalité.
+
+Contrairement à un assistant classique, chaque personnage vit son propre quotidien, retient ce que vous partagez au fil du temps grâce à une **mémoire à long terme**, fait évoluer votre relation sur un **score de complicité (0 à 100)**, échange et comprend des **photos**, répond à vos **appels vocaux en temps réel** et peut même **vous écrire spontanément** durant la journée via notifications push.
+
+> **🔒 Dépôt vitrine uniquement :** Ce dépôt présente les fonctionnalités, les captures d'écran et le guide d'utilisation du projet. Le code source est privé et n'est pas publié ici.
 
 ---
 
-## 🎬 Présentation en images (démo animée)
+## 🎬 Aperçu en action
 
 <div align="center">
-  <img src="docs/screenshots/demo-presentation.gif" alt="Présentation animée de toutes les fonctionnalités de Chat Flirt" width="100%" />
+  <img src="docs/screenshots/demo-presentation.gif" alt="Présentation animée des fonctionnalités de Chat Flirt" width="100%" />
   <br />
-  <sub>Aperçu complet : Connexion OTP • Multi-personas Mobile & Desktop • Chat & Photos • Mémoire & Score • Appel vocal Live • Dashboard Admin</sub>
+  <sub>Connexion OTP • Multi-personas Mobile & Desktop • Chat & Photos • Mémoire & Score • Appel vocal en direct • Espace Admin</sub>
 </div>
 
 ---
 
-## 🚀 Fonctionnalités complètes
+## 🚀 Fonctionnalités
 
 ### 1. 💬 Messagerie naturelle multi-personnages
-- **Plusieurs personas prêts à l'emploi** :
+- **Plusieurs personas avec chacun leur caractère** :
   - **Abby 💕** — *Pétillante & joueuse*
   - **Sophie ✨** — *Douce & romantique*
-  - Ajout et personnalisation illimitée de nouveaux personnages depuis le dashboard `/admin`.
-- **Barre latérale & liste de contacts moderne** : recherche instantanée, aperçu du dernier message, horodatage, badge du stade relationnel et score en direct.
-- **Style SMS authentique & contextuel** : les réponses s'adaptent automatiquement à ton heure locale, au jour de la semaine et à la période de la journée (*matin, midi, après-midi, soirée, nuit*).
-- **Réactions emojis** : le personnage peut réagir spontanément à tes messages marquants (`❤️`, `🥰`, `😂`, `🔥`, etc.), et tu peux réagir aux siens via le sélecteur d'emojis (survol sur Desktop, appui long sur Mobile).
+  - Possibilité d'ajouter et personnaliser d'autres personnages depuis l'espace d'administration.
+- **Liste des discussions claire et réactive** : recherche instantanée de contact, aperçu du dernier message, horodatage, stade relationnel et score affichés en direct.
+- **Discussions vivantes et contextuelles** : le ton et les sujets s'adaptent naturellement à l'heure locale, au jour de la semaine et au moment de la journée (*matin, midi, après-midi, soirée, nuit*).
+- **Réactions emojis** : vos contacts réagissent spontanément aux messages marquants (`❤️`, `🥰`, `😂`, `🔥`, etc.) et vous pouvez réagir aux leurs à tout moment.
 
-### 2. 📸 Partage & compréhension de photos (Vision + Catalogue intelligent)
-- **Envoi de photos par l'utilisateur** : joins une image depuis ton appareil ; elle est redimensionnée côté client puis analysée directement par Gemini Vision pour une réaction naturelle.
-- **Envoi de photos par le personnage** : sélection contextuelle à partir d'un catalogue classé par catégories et tenues (`public/images/classement_images.json` et `public/images/classement_sophie.json`), servi via **Cloudflare R2**.
-- **Cohérence & filtrage progressif** :
-  - Anti-doublon automatique (une photo déjà envoyée n'est pas réutilisée).
-  - Cohérence de tenue et de lieu dans une même scène.
-  - Déblocage progressif de certaines catégories de photos selon le score relationnel (`photoGating`).
-- **Visionneuse plein écran (Lightbox)** : zoom jusqu'à **400 %**, double-clic / pincement tactile (*pinch-to-zoom*), déplacement libre et glissement vertical pour fermer.
+### 2. 📸 Partage & compréhension de photos
+- **Envoi de photos depuis votre appareil** : partagez vos images dans le chat ; votre interlocutrice les analyse visuellement pour y réagir de façon naturelle et cohérente.
+- **Réception de photos contextuelles** : selon l'échange et le moment de la journée, le personnage peut vous envoyer des photos adaptées à la scène et à sa tenue, sans doublons.
+- **Déblocage progressif** : certaines catégories de photos deviennent accessibles au fil de l'évolution de votre complicité.
+- **Visionneuse plein écran** : ouvrez n'importe quelle photo en grand format avec zoom jusqu'à **400 %** (double-clic ou pincement tactile) et glissement pour fermer.
 
 ### 3. 🧠 Mémoire long terme & Progression relationnelle (0–100)
-Chaque personnage possède une mémoire indépendante et persistante dans Supabase, consultable et réinitialisable à tout moment depuis le menu **Mémoire 🧠** :
-- **Souvenirs retenus** : ton prénom/surnom, jusqu'à **40 faits personnels** (`facts`) et **20 moments ou promesses** (`abbyNotes`).
+Chaque personnage dispose d'une mémoire indépendante et persistante qui nourrit vos échanges :
+- **Souvenirs retenus** : votre prénom ou surnom, vos goûts et faits personnels marquants, ainsi que vos moments partagés et promesses.
 - **6 stades relationnels progressifs** :
   1. **0 – 9** : *En froid / Blessée 💔*
   2. **10 – 19** : *Nouvelle rencontre ✨*
@@ -68,36 +68,75 @@ Chaque personnage possède une mémoire indépendante et persistante dans Supaba
   4. **40 – 64** : *Complicité & séduction 😉*
   5. **65 – 84** : *Coup de cœur 💕*
   6. **85 – 100** : *En couple ❤️*
-- **Stade spécial Réconciliation** : en cas de tension après un rapprochement, le personnage garde le souvenir de votre histoire et permet une vraie réconciliation sans repartir de zéro.
+- **Continuité & réconciliation** : en cas de dispute après un rapprochement, votre histoire reste mémorisée pour permettre une vraie réconciliation sans repartir de zéro.
 
-### 4. 📞 Appels vocaux en temps réel (Gemini Live API)
-- **Audio bidirectionnel en direct** : streaming PCM (16 kHz en entrée, 24 kHz en sortie via `AudioWorklet`) connecté à l'API Gemini Live grâce à des jetons éphémères générés côté serveur (`netlify/functions/live-call.mjs`).
-- **Voix dédiée par personnage** (ex. `Aoede` pour Abby, `Despina` pour Sophie).
-- **Contrôles d'appel complets** :
-  - Bascule **Mains-libres** / **Maintenir pour parler (Push-to-Talk)**.
-  - **Sous-titres en temps réel** activables à la volée.
-  - Boutons **Micro (Muet)**, **Son / Haut-parleur** et **Raccrocher**.
-- **Continuité avec le chat écrit** : à la fin de l'appel, un résumé de la discussion vocale et la durée sont enregistrés dans l'historique et la mémoire du personnage.
+### 4. 📞 Appels vocaux en temps réel
+- **Conversation vocale fluide** : discutez de vive voix avec une latence réduite et une voix propre à chaque personnage.
+- **Modes d'écoute flexibles** : choisissez entre le mode **Mains-libres** ou **Maintenir pour parler (Push-to-Talk)**.
+- **Sous-titres en direct** : affichez la transcription en temps réel pendant l'appel.
+- **Contrôles complets** : gestion rapide du **Micro (muet)**, du **Son / Haut-parleur** et du bouton **Raccrocher**.
+- **Suivi dans le chat écrit** : à la fin de l'appel, la durée et un résumé de l'échange s'intègrent automatiquement à votre discussion et à sa mémoire.
 
-### 5. 🔔 Messages spontanés & Notifications Web Push
-- **Vie autonome par créneaux horaires** : grâce au cron `netlify/functions/abby-proactive.mjs` et aux clés **VAPID**, tes contacts peuvent t'envoyer des messages (et parfois une photo) selon leur rythme de journée (*réveil, après le sport, pause déjeuner, après-midi, soirée*), même lorsque l'application est fermée.
-- **Gestion dédiée dans le menu Notifications 🔔** : activation/désactivation en un clic et bouton **Tester maintenant** pour recevoir une notification push immédiate.
+### 5. 🔔 Messages spontanés & Notifications Push
+- **Présence au fil de la journée** : vos contacts peuvent prendre de vos nouvelles d'eux-mêmes selon leur rythme (*réveil, après le sport, pause déjeuner, après-midi, soirée*), parfois accompagnées d'une photo, même lorsque l'application est fermée.
+- **Contrôle simple** : activez, désactivez ou testez la réception des notifications en un clic depuis votre menu.
 
-### 6. 📱 Application PWA installable (Mobile & Desktop)
-- **Installation directe** sur Android, iOS et Desktop (`manifest.webmanifest` + Service Worker `public/sw.js`).
-- **Expérience mobile soignée** : tiroir de contacts plein écran, gestion fluide du clavier virtuel (`interactive-widget=resizes-content`), chargement squelette adaptatif et protection contre la fermeture accidentelle par le bouton Retour.
+### 6. 📱 Application installable (PWA Mobile & Desktop)
+- **Expérience native sans store** : installable directement sur Android, iPhone/iPad, Windows et macOS.
+- **Interface adaptative** : navigation plein écran optimisée sur smartphone (tiroir de contacts, gestion fluide du clavier virtuel) et affichage multi-colonnes confortable sur ordinateur.
 
 ### 7. 🔐 Authentification & Gestion du compte
-- **Connexion flexible** : Email + Mot de passe, ou **code OTP envoyé par email** (validation sans mot de passe).
-- **Inscription complète** : prénom/pseudo, email (validation OTP), **numéro de téléphone international** avec sélecteur de pays (`intl-tel-input`) et mot de passe.
-- **Espace Mon compte 👤** : modification du prénom et du téléphone, changement de mot de passe et suppression définitive du compte.
+- **Connexion au choix** : par email + mot de passe, ou sans mot de passe via un **code de vérification (OTP)** envoyé par email.
+- **Espace Mon compte** : mise à jour du prénom/pseudo, du numéro de téléphone et du mot de passe, ou suppression définitive du compte et de l'ensemble de vos données.
 
-### 8. 🛠️ Dashboard d'administration (`/admin`)
-Une interface d'administration dédiée (`public/admin.html`) protégée par compte admin Supabase (`ADMIN_EMAILS`) ou clé secrète (`ADMIN_SECRET`) :
-- **Vue d'ensemble** : statistiques utilisateurs, messages totaux et sur 24h, abonnés Push actifs, score relationnel moyen, état des services et activité par personnage.
-- **Personas & Photos** : création/édition/désactivation de personnages, prompt dynamique (`{age}`), **recadrage circulaire d'avatar intégré**, configuration des créneaux proactifs et import de catalogue JSON.
-- **Règles IA & Cron** : réglage en temps réel du modèle Gemini, du modèle Live vocal, des températures, limites de tokens/historique/mémoire, paramètres de fréquence du Cron proactif, seuils de filtrage photo et prompts de chaque stade relationnel.
-- **Utilisateurs & Mémoires** : recherche d'utilisateurs, consultation des derniers messages, édition directe de la mémoire et du score relationnel, envoi manuel de notification push, réinitialisation du chat ou suppression d'utilisateur.
+### 8. 🛠️ Administration & Personnalisation *(accès réservé)*
+- Tableau de bord privé dédié au suivi global de la plateforme, à la création et personnalisation de nouveaux personnages, à l'ajustement des comportements et à la gestion des utilisateurs.
+
+---
+
+## 📖 Guide d'utilisation
+
+### 1. Créer un compte et se connecter
+1. Rendez-vous sur **[chat-gf.netlify.app](https://chat-gf.netlify.app/)**.
+2. Ouvrez l'onglet **Créer un compte** et saisissez votre **prénom / pseudo**, votre **adresse email**, votre **numéro de téléphone** (avec indicatif pays) et un **mot de passe** (6 caractères minimum).
+3. Saisissez le **code de vérification (OTP)** reçu par email pour activer votre compte.
+4. Lors de vos prochaines visites, connectez-vous via l'onglet **Se connecter** avec votre mot de passe, ou cliquez sur **Recevoir un code OTP par email** pour une connexion rapide sans mot de passe.
+
+### 2. Discuter et réagir aux messages
+1. Sélectionnez un personnage dans la liste **Discussions** (ou utilisez la barre de recherche).
+2. Rédigez votre message dans le champ en bas de l'écran puis appuyez sur **Envoyer**.
+3. **Réagir ou copier** : survolez un message sur ordinateur (ou faites un appui long sur mobile) pour afficher la barre d'emojis (`❤️`, `😂`, `🥰`, `😮`, `😢`, `😡`, `🔥`, `👍`) ou copier le texte.
+
+### 3. Envoyer et agrandir des photos
+- **Partager une image** : cliquez sur l'icône **image** à gauche de la zone de saisie, sélectionnez une photo sur votre appareil, vérifiez l'aperçu puis envoyez.
+- **Explorer une photo reçue** : cliquez sur n'importe quelle photo dans la conversation pour l'ouvrir en plein écran. Double-cliquez, utilisez la loupe ou pincez l'écran pour zoomer jusqu'à 400 %.
+
+### 4. Passer un appel vocal en direct
+1. Dans une conversation, cliquez sur l'icône **téléphone** en haut à droite.
+2. Autorisez l'accès au microphone si votre navigateur le demande.
+3. Utilisez les options à l'écran pour activer ou couper le **Micro**, régler le **Son**, basculer entre **Mains-libres** et **Push-to-Talk**, ou afficher les **Sous-titres**.
+4. Appuyez sur **Raccrocher** pour terminer l'appel ; un récapitulatif est ajouté automatiquement dans votre fil de discussion.
+
+### 5. Consulter la mémoire et réinitialiser une relation
+Cliquez sur le nom/avatar de votre contact en haut de la conversation pour ouvrir son menu, puis sélectionnez **Mémoire 🧠** :
+- Consultez votre **stade relationnel**, votre **score (/100)**, votre **prénom mémorisé**, les **faits retenus** et les **moments marquants**.
+- **Nouvelle discussion** : vide les messages affichés à l'écran tout en conservant votre relation et sa mémoire.
+- **Effacer sa mémoire** : remet la relation et les souvenirs du personnage à zéro pour repartir d'une page blanche.
+
+### 6. Activer les notifications push
+1. Ouvrez le menu en haut de l'écran (ou l'icône cloche dans la barre des contacts) et sélectionnez **Notifications 🔔**.
+2. Cliquez sur **Activer les notifications** puis acceptez l'autorisation du navigateur.
+3. Appuyez sur **Tester maintenant** pour vérifier instantanément la réception sur votre appareil.
+
+### 7. Installer l'application sur Mobile ou Ordinateur (PWA)
+- **Android / Chrome / Edge (PC & Mac)** : cliquez sur **Installer l'app** depuis le menu de l'application (ou sur l'icône d'installation dans la barre d'adresse du navigateur).
+- **iPhone / iPad (Safari)** : appuyez sur le bouton **Partager**, puis sélectionnez **« Sur l'écran d'accueil »**.
+
+### 8. Gérer ou supprimer votre compte
+Ouvrez **Mon compte 👤** depuis le menu pour :
+- modifier votre **prénom / pseudo** ou votre **numéro de téléphone** ;
+- changer votre **mot de passe** ;
+- **supprimer définitivement** votre compte (efface votre profil, vos historiques, les mémoires associées et vos abonnements aux notifications).
 
 ---
 
@@ -128,12 +167,12 @@ Une interface d'administration dédiée (`public/admin.html`) protégée par com
   </tr>
   <tr>
     <td align="center" width="50%">
-      <strong>Dashboard Admin — Vue d'ensemble</strong><br /><br />
-      <img src="docs/screenshots/desktop-admin.png" alt="Dashboard Admin Vue d'ensemble" width="100%" />
+      <strong>Espace Admin — Vue d'ensemble</strong><br /><br />
+      <img src="docs/screenshots/desktop-admin.png" alt="Espace Admin Vue d'ensemble" width="100%" />
     </td>
     <td align="center" width="50%">
-      <strong>Dashboard Admin — Personas & Photos</strong><br /><br />
-      <img src="docs/screenshots/desktop-admin-personas.png" alt="Dashboard Admin Personas" width="100%" />
+      <strong>Espace Admin — Personas & Photos</strong><br /><br />
+      <img src="docs/screenshots/desktop-admin-personas.png" alt="Espace Admin Personas" width="100%" />
     </td>
   </tr>
 </table>
@@ -163,84 +202,8 @@ Une interface d'administration dédiée (`public/admin.html`) protégée par com
 
 ---
 
-## 🏗️ Architecture du projet
+## 🔒 Code source & Confidentialité
 
-```text
-chat-flirt/
-├── lib/
-│   ├── abby-core.mjs              # Logique des personas, mémoire, stades relationnels & filtrage photos
-│   ├── gemini.mjs                 # Client Gemini REST + bascule multi-modèles + jetons Live éphémères
-│   ├── proactive-sender.mjs       # Génération de messages spontanés & envoi Web Push VAPID
-│   └── supabase.mjs               # Client admin Supabase, chargement config runtime & persistance
-├── netlify/functions/
-│   ├── chat.mjs                   # Endpoint principal (GET historique, POST message/réaction/reset/mémoire)
-│   ├── live-call.mjs              # Initialisation & fin d'appel vocal Gemini Live
-│   ├── abby-proactive.mjs         # Cron planifié de messages proactifs
-│   ├── push-subscribe.mjs         # Abonnement Web Push & notification de test
-│   ├── account.mjs                # Mise à jour du profil & suppression de compte
-│   ├── admin.mjs                  # API complète du dashboard /admin
-│   └── public-config.mjs          # Configuration publique (Supabase, VAPID, personas actifs)
-├── public/
-│   ├── index.html                 # Interface utilisateur principale (Auth, Chat, Modals, Appel vocal)
-│   ├── admin.html                 # Interface Dashboard Admin (/admin)
-│   ├── manifest.webmanifest       # Manifeste PWA installable
-│   ├── sw.js                      # Service Worker (cache App Shell & réception Push en arrière-plan)
-│   ├── css/                       # Feuilles de style (style.css, admin.css)
-│   ├── js/                        # Logique frontend (app.js, voice-call.js, admin.js)
-│   ├── icons/                     # Icônes PWA & avatars par défaut
-│   └── images/                    # Catalogues JSON des photos (classement_images.json, classement_sophie.json)
-├── supabase/
-│   ├── schema.sql                 # Schéma SQL complet (tables, index, RLS & triggers)
-│   ├── email-confirm-otp.html     # Template email de confirmation OTP
-│   └── email-magic-link-otp.html  # Template email de connexion OTP
-├── netlify.toml                   # Configuration build, redirection /admin & en-têtes PWA
-└── package.json
-```
-
----
-
-## ⚙️ Installation & Déploiement
-
-### Prérequis
-- **Node.js** (v18+ recommandé) et **Netlify CLI** (`npm i -g netlify-cli`)
-- Un projet **Supabase** (Base PostgreSQL + Authentification Email/OTP)
-- Une clé API **Google Gemini** ([Google AI Studio](https://aistudio.google.com/app/apikey))
-- *(Optionnel pour les notifications en arrière-plan)* Une paire de clés **VAPID** générée via `npx web-push generate-vapid-keys`
-- *(Optionnel pour l'hébergement CDN des photos)* Un bucket **Cloudflare R2** public
-
-### 1. Cloner et installer les dépendances
-```bash
-git clone <url-de-ton-depot>
-cd chat-flirt
-npm install
-```
-
-### 2. Configurer Supabase
-1. Ouvre ton projet dans **Supabase → SQL Editor**.
-2. Exécute le contenu du fichier [`supabase/schema.sql`](supabase/schema.sql) pour créer les tables (`profiles`, `messages`, `memories`, `push_subscriptions`, `personas`, `app_settings`), les politiques **Row Level Security** et le trigger d'inscription.
-3. *(Optionnel)* Configure les templates d'emails OTP fournis dans [`supabase/email-confirm-otp.html`](supabase/email-confirm-otp.html) et [`supabase/email-magic-link-otp.html`](supabase/email-magic-link-otp.html) dans **Authentication → Email Templates**.
-
-### 3. Configurer les variables d'environnement
-Copie le fichier d'exemple `.env.gemini-example` vers `.env` et renseigne tes clés :
-
-```bash
-cp .env.gemini-example .env
-```
-
-Variables principales (voir [`.env.gemini-example`](.env.gemini-example)) :
-- `GOOGLE_API_KEY` & `MODEL` : clé API Gemini et modèle par défaut.
-- `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` : identifiants de ton projet Supabase.
-- `IMAGE_BASE_URL` / `SOPHIE_IMAGE_BASE_URL` : URLs publiques Cloudflare R2 (ou `/images` en local).
-- `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` : clés Web Push pour les notifications PWA.
-- `ADMIN_EMAILS` / `ADMIN_SECRET` : accès au dashboard `/admin`.
-
-### 4. Lancer en local
-```bash
-netlify dev
-```
-L'application est accessible sur `http://localhost:8888` et le dashboard admin sur `http://localhost:8888/admin`.
-
-### 5. Déployer sur Netlify
-1. Connecte ton dépôt GitHub à **Netlify** (ou utilise `netlify deploy --prod`).
-2. Renseigne les mêmes variables d'environnement dans **Site configuration → Environment variables**.
-3. Le fichier [`netlify.toml`](netlify.toml) configure automatiquement le dossier publié (`public`), les fonctions (`netlify/functions`), la redirection `/admin` et les en-têtes PWA (`/sw.js`, `/manifest.webmanifest`).
+- **Code source privé** : le code applicatif, les configurations serveur et les catalogues multimédias ne sont pas publics et ne sont pas inclus dans ce dépôt.
+- **Usage du dépôt** : ce dépôt sert exclusivement à présenter le projet **Chat Flirt**, ses fonctionnalités et son mode d'emploi pour les utilisateurs.
+- **Tous droits réservés** : toute reproduction, redistribution ou réutilisation sans autorisation est interdite.
