@@ -52,7 +52,7 @@ Contrairement à un assistant classique, chaque personnage vit son propre quotid
 - **Discussions vivantes et contextuelles** : le ton et les sujets s'adaptent naturellement à l'heure locale, au jour de la semaine et au moment de la journée (*matin, midi, après-midi, soirée, nuit*).
 - **Réactions emojis** : vos contacts réagissent spontanément aux messages marquants (`❤️`, `🥰`, `😂`, `🔥`, etc.) et vous pouvez réagir aux leurs à tout moment.
 
-### 2. 📸 Partage & compréhension de photos
+### 2. Partage & compréhension de photos
 - **Envoi de photos depuis votre appareil** : partagez vos images dans le chat ; votre interlocutrice les analyse visuellement pour y réagir de façon naturelle et cohérente.
 - **Réception de photos contextuelles** : selon l'échange et le moment de la journée, le personnage peut vous envoyer des photos adaptées à la scène et à sa tenue, sans doublons.
 - **Déblocage progressif** : certaines catégories de photos deviennent accessibles au fil de l'évolution de votre complicité.
